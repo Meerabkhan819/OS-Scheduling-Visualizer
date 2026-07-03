@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OS CPU Scheduling Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Operating Systems - CPU Scheduler Visualizer</h1>
+            <div class="student-info">
+                <span><strong>Tech Stack:</strong> Node.js | Express | JavaScript</span> | 
+                <span><strong>UI Design:</strong> Glassmorphic Dark Mode Dashboard</span>
+            </div>
+        </header>
+
+        <div class="quiz-controls">
+            <button onclick="fetchQuiz1('FCFS')">Run FCFS Algorithm</button>
+            <button onclick="fetchQuiz1('SJF')">Run SJF Algorithm</button>
+            <button onclick="fetchQuiz2()">Run Priority Scheduling</button>
+        </div>
+
+        <main class="content-section">
+            <h2 id="quizTitle">Select a Scheduling Algorithm to Visualize Data</h2>
+
+            <div class="gantt-container" id="ganttSection" style="display:none;">
+                <h3>📊 Gantt Chart Timeline</h3>
+                <div id="ganttChart" class="gantt-chart"></div>
+            </div>
+
+            <div class="table-container" id="tableSection" style="display:none;">
+                <h3>📋 Calculations Table</h3>
+                <table id="resultTable">
+                    <thead id="tableHead"></thead>
+                    <tbody id="tableBody"></tbody>
+                </table>
+            </div>
+
+            <div class="stats-container" id="statsSection"></div>
+        </main>
+    </div>
+
+    <script src="frontend.js"></script>
+</body>
+</html>
